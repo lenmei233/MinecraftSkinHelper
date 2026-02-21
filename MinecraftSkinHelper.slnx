@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="MinecraftSkinHelper/MinecraftSkinHelper.csproj" />
+  <Project Path="MinecraftSkinHelper.Demo/MinecraftSkinHelper.Demo.csproj" />
+</Solution>
